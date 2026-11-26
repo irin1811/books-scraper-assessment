@@ -1,0 +1,61 @@
+2026-11-26 09:44:31,542 INFO Collected 20 book URLs so far
+2026-11-26 09:44:32,432 INFO Collected 40 book URLs so far
+2026-11-26 09:44:33,018 INFO Collected 60 book URLs so far
+2026-11-26 09:44:34,042 INFO Collected 80 book URLs so far
+2026-11-26 09:44:34,698 INFO Collected 100 book URLs so far
+2026-11-26 09:44:35,325 INFO Collected 120 book URLs so far
+2026-11-26 09:44:36,538 INFO Collected 140 book URLs so far
+2026-11-26 09:44:37,308 INFO Collected 160 book URLs so far
+2026-11-26 09:44:37,884 INFO Collected 180 book URLs so far
+2026-11-26 09:44:38,597 INFO Collected 200 book URLs so far
+2026-11-26 09:44:39,170 INFO Collected 220 book URLs so far
+2026-11-26 09:44:39,824 INFO Collected 240 book URLs so far
+2026-11-26 09:44:40,528 INFO Collected 260 book URLs so far
+2026-11-26 09:44:41,265 INFO Collected 280 book URLs so far
+2026-11-26 09:44:41,958 INFO Collected 300 book URLs so far
+2026-11-26 09:44:42,683 INFO Collected 320 book URLs so far
+2026-11-26 09:44:43,396 INFO Collected 340 book URLs so far
+2026-11-26 09:44:44,007 INFO Collected 360 book URLs so far
+2026-11-26 09:44:44,636 INFO Collected 380 book URLs so far
+2026-11-26 09:44:45,551 INFO Collected 400 book URLs so far
+2026-11-26 09:44:46,123 INFO Collected 420 book URLs so far
+2026-11-26 09:44:46,881 INFO Collected 440 book URLs so far
+2026-11-26 09:44:47,589 INFO Collected 460 book URLs so far
+2026-11-26 09:44:48,333 INFO Collected 480 book URLs so far
+2026-11-26 09:44:49,025 INFO Collected 500 book URLs so far
+2026-11-26 09:44:49,651 INFO Collected 520 book URLs so far
+2026-11-26 09:44:50,368 INFO Collected 540 book URLs so far
+2026-11-26 09:44:52,301 INFO Collected 560 book URLs so far
+2026-11-26 09:44:53,026 INFO Collected 580 book URLs so far
+2026-11-26 09:44:54,204 INFO Collected 600 book URLs so far
+2026-11-26 09:44:55,243 INFO Collected 620 book URLs so far
+2026-11-26 09:44:56,207 INFO Collected 640 book URLs so far
+2026-11-26 09:44:57,238 INFO Collected 660 book URLs so far
+2026-11-26 09:44:58,243 INFO Collected 680 book URLs so far
+2026-11-26 09:44:59,314 INFO Collected 700 book URLs so far
+2026-11-26 09:45:00,207 INFO Collected 720 book URLs so far
+2026-11-26 09:45:01,244 INFO Collected 740 book URLs so far
+2026-11-26 09:45:02,277 INFO Collected 760 book URLs so far
+2026-11-26 09:45:03,315 INFO Collected 780 book URLs so far
+2026-11-26 09:45:03,974 INFO Collected 800 book URLs so far
+2026-11-26 09:45:05,044 INFO Collected 820 book URLs so far
+2026-11-26 09:45:06,115 INFO Collected 840 book URLs so far
+2026-11-26 09:45:07,234 INFO Collected 860 book URLs so far
+2026-11-26 09:45:08,124 INFO Collected 880 book URLs so far
+2026-11-26 09:45:09,159 INFO Collected 900 book URLs so far
+2026-11-26 09:45:10,276 INFO Collected 920 book URLs so far
+2026-11-26 09:45:11,055 INFO Collected 940 book URLs so far
+2026-11-26 09:45:11,759 INFO Collected 960 book URLs so far
+2026-11-26 09:45:12,483 INFO Collected 980 book URLs so far
+2026-11-26 09:45:13,077 INFO Collected 1000 book URLs so far
+2026-11-26 09:46:29,054 INFO Scraped 100/1000
+2026-11-26 09:47:48,715 INFO Scraped 200/1000
+2026-11-26 09:49:04,372 INFO Scraped 300/1000
+2026-11-26 09:50:30,864 INFO Scraped 400/1000
+2026-11-26 09:51:48,733 INFO Scraped 500/1000
+2026-11-26 09:53:24,385 INFO Scraped 600/1000
+2026-11-26 09:55:10,459 INFO Scraped 700/1000
+2026-11-26 09:57:11,486 INFO Scraped 800/1000
+2026-11-26 09:59:03,410 INFO Scraped 900/1000
+2026-11-26 10:00:35,277 INFO Scraped 1000/1000
+2026-11-26 10:00:35,330 INFO Done: 1000 rows, 0 failed, 967 seconds
